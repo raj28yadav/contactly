@@ -17,9 +17,7 @@ app.use(express.urlencoded({ extended: false}));
 app.use("/api/contacts", contactRoute);
 
 app.listen(port, () => {
-    console.log("Server started");
+    console.log(`Server started`);
 });
-app.listen(port, () => {
-    console.log("Server started");
-});
+
 
